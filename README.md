@@ -22,10 +22,9 @@ AI Engineer based in Riyadh, Saudi Arabia. B.Sc. Computer Science, Qassim Univer
 
 I build retrieval-augmented and agentic systems on AWS Bedrock, and applied computer vision pipelines for inspection and geospatial work. Most of my focus goes to Arabic-language NLP — where thin datasets and dialect variation break most off-the-shelf approaches.
 
-- 🔭 **Currently building:** a multi-agent research-gap discovery pipeline (OpenAlex retrieval → gap extraction → clustering → verification)
-- 🌱 **Currently learning:** agent evaluation frameworks, production LLM observability
-- 🎯 **Open to:** AI Engineer roles in Saudi Arabia
-- 📫 **Reach me:** salehomair1424@gmail.com
+
+-  **Open to:** AI Engineer roles in Saudi Arabia
+-  **Reach me:** salehomair1424@gmail.com
 
 ---
 
